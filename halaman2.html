@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ceritaku</title>
+
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: #e8f5e9;
+        }
+
+        /* Judul */
+        h1 {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 40px;
+            color: #1b5e20;
+        }
+
+        /* Container */
+        .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 50px 80px;
+        }
+
+        .text {
+            width: 50%;
+            font-size: 18px;
+            color: #2e7d32;
+            line-height: 1.6;
+        }
+
+        h2 {
+            color: #1b5e20;
+            margin-bottom: 15px;
+        }
+
+        .image img {
+            width: 320px;
+            height: 320px;
+            border-radius: 50%;
+            object-fit: cover;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+        }
+
+        .image-right { margin-right: 50px; }
+        .image-left { margin-left: 50px; }
+
+        /* Popup */
+        #popupCard {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.6);
+            justify-content: center;
+            align-items: center;
+            z-index: 999;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            max-width: 400px;
+            width: 90%;
+            animation: fadeIn 0.5s;
+        }
+
+        @keyframes fadeIn {
+            from {opacity: 0; transform: scale(0.8);}
+            to {opacity: 1; transform: scale(1);}
+        }
+
+        /* Button */
+        .btn-container {
+            display: flex;
+            justify-content: center;
+            margin: 30px 0 60px;
+            padding: 0 20px;
+        }
+
+        .btn {
+            width: 100%;
+            max-width: 600px;
+            padding: 15px;
+            background: #1b5e20;
+            color: white;
+            border: none;
+            border-radius: 30px;
+            font-size: 18px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #2e7d32;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Selamat Datang di PetualanganKu</h1>
+
+<!-- Section 1 -->
+<div class="container">
+    <div class="text">
+        <h2>Petualangan di Gunung Kahung</h2>
+        <p>
+            Pengalaman mendaki Gunung Kahung adalah salah satu momen yang tidak akan pernah saya lupakan.
+            Saya memulai perjalanan dengan penuh semangat, menyusuri jalur hutan yang hijau dan udara yang segar.
+        </p>
+        <p>
+            Perjalanan tidak selalu mudah, jalan yang terjal dan rasa lelah sering kali datang,
+            namun semua terbayar ketika sampai di puncak dan melihat pemandangan alam yang luar biasa indah.
+        </p>
+        <p>
+            Gunung mengajarkan saya arti kesabaran, perjuangan, dan keindahan alam yang sesungguhnya.
+        </p>
+    </div>
+    <div class="image image-right">
+        <img src="gerbangkahung.jpeg">
+    </div>
+</div>
+
+<!-- Section 2 -->
+<div class="container">
+    <div class="image image-left">
+        <img src="airterjun.jpeg">
+    </div>
+    <div class="text">
+        <h2>Keindahan Air Terjun Gunung Kahung</h2>
+        <p>
+            Salah satu momen paling menakjubkan adalah ketika menemukan air terjun tersembunyi di tengah hutan.
+            Suara gemericik air menciptakan suasana yang damai dan menenangkan.
+        </p>
+        <p>
+            Airnya jernih, mengalir di antara bebatuan alami, dikelilingi pepohonan hijau yang rimbun.
+            Cahaya matahari yang masuk melalui celah daun membuat pemandangan semakin indah.
+        </p>
+        <p>
+            Tempat ini menjadi salah satu kenangan terbaik dalam perjalanan saya di Gunung Kahung.
+        </p>
+    </div>
+</div>
+
+<!-- Section 3 -->
+<div class="container">
+    <div class="text">
+        <h2>Keindahan Pohon Bonsai di Puncak Gunung Kahung</h2>
+        <p>
+            Saat hampir mencapai puncak Gunung Kahung, saya menemukan pemandangan yang sangat unik,
+            yaitu pohon-pohon kecil yang menyerupai bonsai alami yang tumbuh di antara bebatuan.
+        </p>
+        <p>
+            Meskipun berada di ketinggian dengan kondisi yang keras, pohon-pohon ini tetap tumbuh
+            dengan bentuk yang indah dan artistik.
+        </p>
+        <p>
+            Momen ini menjadi salah satu pengalaman paling berkesan dalam perjalanan saya.
+        </p>
+    </div>
+    <div class="image image-right">
+        <img src="bongsai.jpeg">
+    </div>
+</div>
+
+<!-- Section 4 -->
+<div class="container">
+    <div class="image image-left">
+        <img src="puncak.jpeg">
+    </div>
+    <div class="text">
+        <h2>Keberhasilan Mencapai Puncak di Tengah Badai</h2>
+        <p>
+            Setelah melalui perjalanan panjang, saya berhasil mencapai puncak Gunung Kahung.
+        </p>
+        <p>
+            Tidak lama kemudian, badai datang di puncak. Angin kencang dan hujan membuat suasana menegangkan.
+        </p>
+        <p>
+            Namun saya tetap bangga karena telah mencapai tujuan.
+        </p>
+    </div>
+</div>
+
+<!-- Penutup -->
+<div style="text-align:center; padding:50px; background:#c8e6c9;">
+    <h2>Terima Kasih</h2>
+    <p>
+        Terima kasih telah membaca cerita perjalanan saya. Semoga cerita ini memberikan inspirasi.
+    </p>
+    <p style="font-style: italic;">
+        "Gunung Kahung bukan hanya tentang ketinggian, tetapi tentang perjalanan, perjuangan,
+        dan keberanian menghadapi badai."
+    </p>
+</div>
+
+<!-- Button -->
+<div class="btn-container">
+    <button class="btn" onclick="bukaCard()">Selesai Membaca</button>
+</div>
+
+<!-- Popup -->
+<div id="popupCard">
+    <div class="card">
+        <h2>🌄 Petualangan Berikutnya</h2>
+        <p>Tunggu petualangan ku selanjutnya...</p>
+        <button onclick="lanjutHalaman()" style="padding:10px 20px; background:#1b5e20; color:white; border:none; border-radius:20px;">
+            Kembali ke Awal
+        </button>
+    </div>
+</div>
+
+<script>
+function bukaCard() {
+    document.getElementById("popupCard").style.display = "flex";
+}
+function lanjutHalaman() {
+    window.location.href = "halaman1.html";
+}
+</script>
+
+</body>
+</html>

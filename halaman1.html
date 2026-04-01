@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Petualang</title>
+
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Poppins:wght@500&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+
+            /* Background Gunung */
+            background: url('backgroundhalaman1.jpeg') no-repeat center center/cover;
+
+            font-family: 'Montserrat', sans-serif;
+            position: relative;
+        }
+
+        /* Overlay biar teks jelas */
+        body::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.4);
+            z-index: 0;
+        }
+
+        .judul {
+            text-align: center;
+            animation: melayang 3s ease-in-out infinite;
+            padding: 20px;
+            border-radius: 10px;
+            position: relative;
+            z-index: 1;
+        }
+
+        h1 {
+            font-size: 42px;
+            font-weight: bold;
+            color: white;
+            margin: 0;
+        }
+
+        h2 {
+            font-size: 36px;
+            font-weight: bold;
+            color: #e8f5e9;
+            margin-top: 5px;
+        }
+
+        @keyframes melayang {
+            0%   { transform: translateY(0); }
+            50%  { transform: translateY(-15px); }
+            100% { transform: translateY(0); }
+        }
+
+        button {
+            margin-top: 30px;
+            padding: 14px 35px;
+            font-size: 16px;
+            border: none;
+            border-radius: 30px;
+            background: linear-gradient(135deg, #1b5e20, #66bb6a);
+            color: white;
+            cursor: pointer;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 500;
+            letter-spacing: 1px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            transition: all 0.3s ease;
+            position: relative;
+            z-index: 1;
+        }
+
+        button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="judul">
+        <h1>Petualangan ku</h1>
+        <h2>Gunung Kahung</h2>
+    </div>
+
+    <button onclick="window.location.href='halaman2.html'">
+        Lanjut Petualangan →
+    </button>
+
+</body>
+</html>
